@@ -1,0 +1,184 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #111827;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f8fafc;
+    padding: 0 15px;
+    font-size: 16px;
+}
+
+/* NAV */
+nav {
+    background: linear-gradient(90deg, #0f766e, #2563eb);
+    padding: 15px 40px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+    /* CENTRALIZA MENU */
+    margin: 0 -15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+/* CONTAINER CENTRAL (ESSENCIAL) */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* SEÇÕES */
+section {
+    margin-bottom: 30px;
+}
+
+/* TÍTULOS */
+h1 {
+    color: #0f766e;
+    font-size: 34px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+/* TEXTO */
+p {
+    color: #374151;
+}
+
+/* CARDS (se quiser usar depois) */
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+    border-left: 4px solid #0f766e;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* LISTAS */
+ul {
+    padding-left: 20px;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #0f766e;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* BOTÕES */
+button {
+    background-color: #0f766e;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #115e59;
+    transform: scale(1.05);
+}
+
+/* BOTÕES FLUTUANTES */
+.botoes {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+}
+
+/* DARK MODE */
+.dark {
+    background-color: #0b1220;
+    color: #e5e7eb;
+}
+
+.dark nav {
+    background: linear-gradient(90deg, #0f172a, #1e3a8a);
+}
+
+.dark .container {
+    background-color: #1f2937;
+}
+
+.dark h1 {
+    color: #2dd4bf;
+}
+
+.dark h2,
+.dark p {
+    color: #cbd5e1;
+}
+
+.dark table {
+    background-color: #1f2937;
+}
+
+.dark td {
+    border-top: 1px solid #374151;
+}
+
+/* TAMANHO DE FONTE */
+body.fonte-grande {
+    font-size: 20px;
+}
+
+body.fonte-pequena {
+    font-size: 14px;
+}
+
+.dark .container {
+    background-color: #1f2937;
+}
+
+.dark .card {
+    background-color: #1f2937;
+}
+
+.dark .receita {
+    background-color: #1f2937;
+}

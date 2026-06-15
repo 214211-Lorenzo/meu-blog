@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contato</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">Sobre</a>
+        <a href="curriculum.html">Currículo</a>
+        <a href="contact.html">Contato</a>
+        <a href="receitas.html">Receitas</a>
+    </nav>
+
+    <div class="botoes">
+        <button onclick="modoEscuro()">🌙</button>
+        <button onclick="diminuirFonte()">A-</button>
+        <button onclick="aumentarFonte()">A+</button>
+    </div>
+
+    <main>
+
+        <div class="content">
+
+            <div class="card">
+                <h1>Contato</h1>
+                <p>Preencha o formulário abaixo para entrar em contato comigo.</p>
+            </div>
+
+            <div class="card">
+                <form>
+                    <label>Nome:</label><br>
+                    <input type="text" id="nome" style="width:100%; padding:8px;"><br><br>
+
+                    <label>Email:</label><br>
+                    <input type="email" id="email" style="width:100%; padding:8px;"><br><br>
+
+                    <label>Mensagem:</label><br>
+                    <textarea id="msg" style="width:100%; padding:8px; height:120px;"></textarea><br><br>
+
+                    <button type="button" onclick="validar()">Enviar</button>
+                </form>
+            </div>
+
+        </div>
+
+
+        <aside>
+
+            <div class="card">
+                <h2>Informações</h2>
+                <p>Você pode entrar em contato para dúvidas, sugestões ou oportunidades.</p>
+            </div>
+
+            <div class="card">
+                <h2>Outras formas</h2>
+                <ul>
+                    <li>Email: melloduartelorenzo@gmail.com</li>
+                    <li>Email: 214211@upf.br</li>
+                    <li>Telefone: (54) 99118-3057</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <a href="index.html">
+                    <button type="button">Voltar</button>
+                </a>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
