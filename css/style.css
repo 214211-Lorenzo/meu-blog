@@ -8,7 +8,6 @@ body {
     font-size: 16px;
 }
 
-/* NAV */
 nav {
     background: linear-gradient(90deg, #0f766e, #2563eb);
     padding: 15px 40px;
@@ -16,7 +15,6 @@ nav {
     gap: 25px;
     align-items: center;
     justify-content: center;
-    /* CENTRALIZA MENU */
     margin: 0 -15px;
 }
 
@@ -34,7 +32,6 @@ nav a:hover {
     transform: translateY(-2px);
 }
 
-/* CONTAINER CENTRAL (ESSENCIAL) */
 .container {
     max-width: 900px;
     margin: 40px auto;
@@ -44,12 +41,21 @@ nav a:hover {
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
 
-/* SEÇÕES */
+/* SEÇÕES COM BORDA VERDE */
 section {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+    border-left: 4px solid #0f766e;
     margin-bottom: 30px;
+    transition: 0.2s;
 }
 
-/* TÍTULOS */
+section:hover {
+    transform: translateY(-4px);
+}
+
 h1 {
     color: #0f766e;
     font-size: 34px;
@@ -62,12 +68,10 @@ h2 {
     margin-bottom: 10px;
 }
 
-/* TEXTO */
 p {
     color: #374151;
 }
 
-/* CARDS (se quiser usar depois) */
 .card {
     background: white;
     padding: 22px;
@@ -81,12 +85,10 @@ p {
     transform: translateY(-4px);
 }
 
-/* LISTAS */
 ul {
     padding-left: 20px;
 }
 
-/* TABELA */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -105,7 +107,6 @@ td {
     border-top: 1px solid #e5e7eb;
 }
 
-/* BOTÕES */
 button {
     background-color: #0f766e;
     color: white;
@@ -121,7 +122,6 @@ button:hover {
     transform: scale(1.05);
 }
 
-/* BOTÕES FLUTUANTES */
 .botoes {
     position: fixed;
     bottom: 20px;
@@ -131,7 +131,6 @@ button:hover {
     z-index: 1000;
 }
 
-/* DARK MODE */
 .dark {
     background-color: #0b1220;
     color: #e5e7eb;
@@ -142,6 +141,10 @@ button:hover {
 }
 
 .dark .container {
+    background-color: #1f2937;
+}
+
+.dark section {
     background-color: #1f2937;
 }
 
@@ -162,17 +165,12 @@ button:hover {
     border-top: 1px solid #374151;
 }
 
-/* TAMANHO DE FONTE */
 body.fonte-grande {
     font-size: 20px;
 }
 
 body.fonte-pequena {
     font-size: 14px;
-}
-
-.dark .container {
-    background-color: #1f2937;
 }
 
 .dark .card {
